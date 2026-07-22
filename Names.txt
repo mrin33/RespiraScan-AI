@@ -1,0 +1,16 @@
+1. Doctor Login
+Name: Dr. Sarah Jenkins
+Email ID: sarah.jenkins@gmail.com
+Password: password123
+NMC ID: 99123
+
+Name: Arya Joshi
+Email: aryajoshi@gmail.com
+Password: password999
+NMC ID: 99124
+
+2. Patient Login
+Name: John Doe
+Email ID: john.doe@gmail.com
+Password: password123
+Associated Doctor ID: 99123 (Dr. Sarah Jenkins)
